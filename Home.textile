@@ -5,6 +5,3 @@ Hopefully you find any information that can help you here & please always feel f
 
 *_Please contact me on discord: Dypsy#9755_*
 *_Or join the server on Discord: "CoD MC":https://discord.gg/vBDhsxZ9Qd_*
-
-1.[Home](https://github.com/i-Dypsy/bo3-wiki/wiki)
-+ [Lua](https://github.com/i-Dypsy/bo3-wiki/wiki/Lua)
