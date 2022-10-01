@@ -1,1 +1,0 @@
-**_This page will cover all "basic" bits of information people will need to start modding Call Of Duty Black Ops 3._**
