@@ -59,5 +59,5 @@ Otherwise if your LUA file is in a custom folder inside of the ```hud``` folder 
 ```
 require("ui.uieditor.widgets.hud.YOURFOLDERNAME.YOURLUAFILENAME")
 ```
-From here you would just change ```YOURFOLDERNAME``` to the folder your LUA File is in,
+From here you would just change ```YOURFOLDERNAME``` to the folder your LUA File is in
 & for ```YOURLUAFILENAME``` you would change this to your LUA file name.
