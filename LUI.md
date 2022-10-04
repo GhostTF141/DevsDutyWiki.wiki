@@ -84,7 +84,7 @@ LuiLoad( "ui.uieditor.menus.hud.YOURFOLDERNAME.YOURFILENAME" );
 Again changing ```YOURFOLDERNAME``` to the folder your LUA File is in
 & for ```YOURLUAFILENAME``` you would change this to your LUA file name.
 
-# How To Position Your Widgets
+# How To Position Your Widgets/Elements
 ## Positioning A Widget
 
 To position your widget on screen you would do as shown below:
@@ -105,3 +105,5 @@ This is where using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lu
 
 This red box is the size of your Widget/Element.
 So in game anything your make such as a ```UIImage``` or ```UIText``` element in ```YOURWIDGETFILENAME``` will show up in this space.
+
+## Positioning A Widget Within A Widget
