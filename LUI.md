@@ -30,3 +30,13 @@ LUI Editor is definitely the "better" application to use as it works with not ju
 You can download LUI Editor from [Here](https://mega.nz/file/zzRCibYR#R4IZQ1OMwKYFH7SkLf4jaCT1bSjintvuc_g826NjAMA)
 
 Thanks To ```LilRifa``` for the application!
+
+## LuiGUI
+
+LuiGUI is an application made by ```Ardivee```.
+What this application does is it makes it easier to get placements for Elements on screen just like ```LilRifa's LUI Editor```.
+
+LuiGUI isn't the "best" application to use but it still does what it was intended to do, which was to give you a easier time when placing elements on screen. 
+You can download LuiGUI from [Here](https://mega.nz/file/T2gGxbLY#gEPhSpgLOqa_0t6V05akXT3eDw8vcc1b-HMoGLf3axU)
+
+Thanks To ```Ardivee``` for the application!
