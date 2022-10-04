@@ -1,2 +1,2 @@
 # Scripting Basics
- # Change Starting Weapon
+ ## Change Starting Weapon
