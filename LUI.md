@@ -42,7 +42,7 @@ You can download LuiGUI from [Here](https://mega.nz/file/T2gGxbLY#gEPhSpgLOqa_0t
 Thanks To ```Ardivee``` for the application!
 
 # How To Require LUA Files
-## Main HUD File
+## Requiring In LUA
 
 Inside of your Main HUD that you downloaded earlier you'll see a bunch of ```require``` lines at the top of the file.
 
@@ -60,4 +60,22 @@ Otherwise if your LUA file is in a custom folder inside of the ```hud``` folder 
 require("ui.uieditor.widgets.hud.YOURFOLDERNAME.YOURLUAFILENAME")
 ```
 From here you would just change ```YOURFOLDERNAME``` to the folder your LUA File is in
+& for ```YOURLUAFILENAME``` you would change this to your LUA file name.
+
+## LuiLoad
+
+To use a custom HUD in your map you also need to ```LuiLoad``` the Main HUD in CSC.
+
+This doesn't need much explaining as its pretty straight forward just like the last section.
+To do a ```LuiLoad``` you will do:
+``` 
+LuiLoad( "ui.uieditor.menus.hud.YOURFILENAME" );
+```
+
+Also take into account that like above if you have a custom folder inside the ```hud``` folder the you also need to reference that here in CSC
+As Such:
+``` 
+LuiLoad( "ui.uieditor.menus.hud.YOURFOLDERNAME.YOURFILENAME" );
+```
+Again changing ```YOURFOLDERNAME``` to the folder your LUA File is in
 & for ```YOURLUAFILENAME``` you would change this to your LUA file name.
