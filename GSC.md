@@ -10,6 +10,6 @@ Find this line: ```zm_usermap::main();```
 
 Add the following underneath: 
 
-```startingWeapon = "anyweapon";```
-weapon = getWeapon(startingWeapon);
+```startingWeapon = "anyweapon";
+weapon = getWeapon(startingWeapon);```
 level.start_weapon = (weapon);
