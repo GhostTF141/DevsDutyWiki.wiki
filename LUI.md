@@ -20,21 +20,10 @@ This is where everything you make for your HUD will be required & placed, think 
 
 If you're planning on doing any editing to the HUD for your map/mod then please be sure to download [Here](https://mega.nz/file/PqxQTDjY#5KIBaBDsJ3ZOJ9mk8yelYCi3fB0VFXqj8pbQDNlKVbs).
 
-# Element Basics
-## Creating An Image Element
+# Applications To Consider
+## LUI Editor
 
-Down below I will show you how to create a Image Element in LUA.
+LUI Editor is an application made by LilRifa.
+What this application does is it makes it easier to get placements for Elements on screen.
 
-```
-self.testImage = LUI.UIImage.new()
-self.testImage:setLeftRight(true, true, 0, 0)
-self.testImage:setTopBottom(true, true, 0, 0)
-self.testImage:setImage(RegisterImage("test_image"))
-self:addElement(self.testImage)
-```
-So to explain the above let's go line by line:
-
-First of all we have to make the element use the ```UIImage``` element in LUI by doing:
-```
-self.testImage = LUI.UIImage.new()
-```
+LUI Editor is definitely the "better" application to use as it works with not just placing one element on screen but also works with adding widgets inside of other widgets.
