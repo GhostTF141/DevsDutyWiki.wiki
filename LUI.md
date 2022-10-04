@@ -1,6 +1,6 @@
 # Requirements
  
-BOTH VS 2015 and 2013 runtimes (x64 editions): [2015](https://www.microsoft.com/en-gb/download/details.aspx?id=48145), [2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784).
+Both VS 2015 and 2013 runtimes (x64 editions): [2015](https://www.microsoft.com/en-gb/download/details.aspx?id=48145), [2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784).
 
 When you first download Mod Tools, one of the many things you should do is download [L3akMod](https://mega.nz/file/cVpmDBZA#9frRl0NLk6hg7PA0tvBm6MItZeRSN_DDyrtht_fghUs).
 
