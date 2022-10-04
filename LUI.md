@@ -134,4 +134,11 @@ I now have 2 different elements in [LUI Editor](https://github.com/i-Dypsy/bo3-w
 
 That will be my ```Container``` & ```Widget``` files sizing done!
 
+Then this is where  ```file B``` comes into play, you then use the program of your choice from the 2 available above to get the placements of 
+```file B``` inside of ```File A```.
+
+Lets say I want ```file B``` to display at a certain point in ```file A```, I would then repeat what I did above to get the placements but make the Anchors set to Left & Top of ```true``` and Right & Bottom to ```false``` and make sure that my placements are exactly where I want my ```file B``` contents to show.
+
+```file B``` will need its own ```Widget``` sizing like how ```file A``` did above. 
+
 You can learn more by using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) yourself & testing things out to get comfortable with the way LUA handles Anchors and Placements.
