@@ -30,9 +30,9 @@ Find this line: ```zm_usermap::main();```
 
 Add the following underneath: 
 
-```level.additionalprimaryweapon_limit = YourNumber;```
+```level.additionalprimaryweapon_limit = 3;```
 
-Change ```YourNumber``` to your desired weapon limit & you're finished.
+Change ```3``` to your desired weapon limit & you're finished.
 
 Save the file, link your map/mod & enjoy your Changes!
 
