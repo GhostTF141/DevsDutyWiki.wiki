@@ -1,5 +1,5 @@
 I am a Sidebar!
 
 - [[LUI]]
-  - [[LUI#Requirements]]
+  - [[#Requirements]]
 = [link](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI)
