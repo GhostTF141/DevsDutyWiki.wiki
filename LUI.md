@@ -1,9 +1,7 @@
 <details>
-[Requirements](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI/)
-</details>
 
-<details>
 [Requirements](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI/)
+
 </details>
 
 Requirements: 
