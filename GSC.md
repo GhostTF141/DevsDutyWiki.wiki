@@ -10,7 +10,11 @@ Find this line: ```zm_usermap::main();```
 
 Add the following underneath: 
 ```
-startingWeapon = "anyweapon";
+startingWeapon = "YourWeapon";
 weapon = getWeapon(startingWeapon);
 level.start_weapon = (weapon);
 ```
+
+Replace ```YourWeapon``` with the weapon file name of your choice. (Example: ar_standard)
+
+Save the file, link your map/mod & enjoy your shiny new weapon!
