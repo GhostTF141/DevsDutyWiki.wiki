@@ -6,7 +6,7 @@ BOTH VS 2015 and 2013 runtimes (x64 editions): [2015](https://www.microsoft.com/
 
 When you first download Mod Tools, one of the many things you should do is download [L3akMod](https://mega.nz/file/cVpmDBZA#9frRl0NLk6hg7PA0tvBm6MItZeRSN_DDyrtht_fghUs).
 
-This .dll file goes into your Root Black Ops 3 directorys bin folder as such: _**"F:\Steam\steamapps\common\Call of Duty Black Ops III\bin".**_
+This .dll file goes into your Root Black Ops 3 directorys bin folder as such: _**```F:\Steam\steamapps\common\Call of Duty Black Ops III\bin```.**_
 
 ![image](https://user-images.githubusercontent.com/114828812/193423784-56de35b3-9de5-43cf-8a37-7a8c994021a2.png)
 
