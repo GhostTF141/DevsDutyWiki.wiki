@@ -40,3 +40,24 @@ LuiGUI isn't the "best" application to use but it still does what it was intende
 You can download LuiGUI from [Here](https://mega.nz/file/T2gGxbLY#gEPhSpgLOqa_0t6V05akXT3eDw8vcc1b-HMoGLf3axU).
 
 Thanks To ```Ardivee``` for the application!
+
+# How To Require LUA Files
+## Main HUD File
+
+Inside of your Main HUD that you downloaded earlier you'll see a bunch of ```require``` lines at the top of the file.
+
+These ```require``` lines are for other LUA files that this file uses.
+When you create a LUA file that you want to appear on the HUD you will require that file inside of this Base HUD file.
+
+To ```require``` a file you would do:
+```
+require("ui.uieditor.widgets.hud.YOURLUAFILENAME")
+```
+From here you would just change ```YOURLUAFILENAME``` to your LUA files name.
+
+Otherwise if your LUA file is in a custom folder inside of the ```hud``` folder then you would do:
+```
+require("ui.uieditor.widgets.hud.YOURFOLDERNAME.YOURLUAFILENAME")
+```
+From here you would just change ```YOURFOLDERNAME``` to the folder your LUA File is in,
+& for ```YOURLUAFILENAME``` you would change this to your LUA file name.
