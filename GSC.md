@@ -32,4 +32,6 @@ Add the following underneath:
 
 ```level.additionalprimaryweapon_limit = Your_Number;```
 
-Change ```Your_Number``` to whatever your desired weapon limit is and you're finished.
+Change ```Your_Number``` to your desired weapon limit & you're finished.
+
+Save the file, link your map/mod & enjoy your Changes!
