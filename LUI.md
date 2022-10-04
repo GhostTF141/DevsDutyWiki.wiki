@@ -12,7 +12,7 @@ What this .dll allows you to do is to utilise Lua in Black Ops 3 Mod Tools, this
 
 Thanks to _**```The D3V Team (DTZxPorter, SE2Dev, Nukem)```**_ we today have access to Lua in Black Ops 3 Mod Tools.
 
-# Main HUD Base
+## Main HUD Base
 
 The HUD base is your main LUA file.
 
