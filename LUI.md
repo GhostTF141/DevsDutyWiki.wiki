@@ -73,6 +73,7 @@ LuiLoad( "ui.uieditor.menus.hud.YOURFILENAME" );
 ```
 
 Also take into account that like above if you have a custom folder inside the ```hud``` folder the you also need to reference that here in CSC
+
 As Such:
 ``` 
 LuiLoad( "ui.uieditor.menus.hud.YOURFOLDERNAME.YOURFILENAME" );
