@@ -8,7 +8,8 @@ Go to ```BlackOps3Root/usermaps/MAPNAME/scripts/zm``` and open the ```mapname.gs
 
 Find this line: ```zm_usermap::main();```
 
-Add the following underneath: 
+Add the following underneath:
+
 ```level.start_weapon = GetWeapon("YourWeapon");```
 
 Replace ```YourWeapon``` with the weapon file name of your choice. (Example: ar_standard)
