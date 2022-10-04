@@ -9,8 +9,7 @@ Go to ```BlackOps3Root/usermaps/MAPNAME/scripts/zm``` and open the ```map name.g
 Find this line: ```zm_usermap::main();```
 
 Add the following underneath: 
-```
-startingWeapon = "anyweapon";
+```startingWeapon = "anyweapon";
 weapon = getWeapon(startingWeapon);
 level.start_weapon = (weapon);
 ```
