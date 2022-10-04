@@ -10,9 +10,7 @@ Find this line: ```zm_usermap::main();```
 
 Add the following underneath: 
 ```
-startingWeapon = "YourWeapon";
-weapon = getWeapon(startingWeapon);
-level.start_weapon = (weapon);
+level.start_weapon = GetWeapon("YourWeapon");
 ```
 
 Replace ```YourWeapon``` with the weapon file name of your choice. (Example: ar_standard)
