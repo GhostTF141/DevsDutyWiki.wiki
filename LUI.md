@@ -64,7 +64,7 @@ From here you would just change ```YOURFOLDERNAME``` to the folder your LUA File
 
 ## LuiLoad
 
-To use a custom HUD in your map you also need to ```LuiLoad``` the Main HUD in CSC.
+To use a custom HUD in your map you will also need to ```LuiLoad``` the Main HUD in CSC.
 
 This doesn't need much explaining as its pretty straight forward just like the last section.
 To do a ```LuiLoad``` you will do:
