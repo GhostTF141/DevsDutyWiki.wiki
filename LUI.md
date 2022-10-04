@@ -11,3 +11,11 @@ This .dll file goes into your Root Black Ops 3 directorys bin folder as such: _*
 What this .dll allows you to do is to utilise Lua in Black Ops 3 Mod Tools, this means that you can download and use released HUD's and other released stuff like in-game menus in your custom maps/mods. Without this .dll Lua will not be useable in any capacity as the Compiler didn't support Lua on release of the tools.
 
 Thanks To _**The D3V Team (DTZxPorter, SE2Dev, Nukem)**_ we today have access to Lua in Black Ops 3 Mod Tools.
+
+# Main HUD Base
+
+The HUD base is your main LUA file.
+
+This is where everything you make for your HUD will be required & placed, think of this file as a ```Container```.
+
+If you're planning on doing any editing to the HUD for your map/mod then please be sure to download [Here](https://mega.nz/file/PqxQTDjY#5KIBaBDsJ3ZOJ9mk8yelYCi3fB0VFXqj8pbQDNlKVbs).
