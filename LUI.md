@@ -21,6 +21,6 @@ This is where everything you make for your HUD will be required & placed, think 
 If you're planning on doing any editing to the HUD for your map/mod then please be sure to download [Here](https://mega.nz/file/PqxQTDjY#5KIBaBDsJ3ZOJ9mk8yelYCi3fB0VFXqj8pbQDNlKVbs).
 
 # Element Basics
-## Creating A Image Element
+## Creating An Image Element
 
 
