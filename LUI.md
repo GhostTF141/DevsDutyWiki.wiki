@@ -37,6 +37,9 @@ LuiGUI is an application made by ```Ardivee```.
 What this application does is it makes it easier to get placements for Elements on screen just like ```LilRifa's LUI Editor```.
 
 LuiGUI isn't the "best" application to use but it still does what it was intended to do, which was to give you a easier time when placing elements on screen. 
+
+![image](https://user-images.githubusercontent.com/114828812/193947036-fa4e3ac1-f222-490d-af13-95ad04f895e6.png)
+
 You can download LuiGUI from [Here](https://mega.nz/file/T2gGxbLY#gEPhSpgLOqa_0t6V05akXT3eDw8vcc1b-HMoGLf3axU).
 
 Thanks To ```Ardivee``` for the application!
@@ -80,3 +83,25 @@ LuiLoad( "ui.uieditor.menus.hud.YOURFOLDERNAME.YOURFILENAME" );
 ```
 Again changing ```YOURFOLDERNAME``` to the folder your LUA File is in
 & for ```YOURLUAFILENAME``` you would change this to your LUA file name.
+
+# How To Position Your Widgets
+## Positioning A Widget
+
+To position your widget on screen you would do as shown below:
+
+```
+local YOURWIDGET = CoD.YOURWIDGETFILENAME.new(HudRef, InstanceRef)
+YOURWIDGET:setLeftRight(false, true, -300, 0)
+YOURWIDGET:setTopBottom(false, true, -120, 0)
+HudRef:addElement(YOURWIDGET)
+HudRef.YOURWIDGETFILENAME= YOURWIDGET
+```
+So this is where many people get confused, so pay attention!
+Earlier we spoke about using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) to get the position of your widgets/elements on screen.
+
+This is where using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) comes in handy. If you open LUI Editor, select ```Create New Element``` and set the anchors and on Left & Top to ```false```, while having Right & Bottom as ```true```, and have the exact same placements as above then there will be a red box that is positioned in the bottom right of the screen as shown below:
+
+![LUI-Editor 05_10_2022 00_13_31](https://user-images.githubusercontent.com/114828812/193947389-6668a7b3-5e7d-4a1a-9e8b-970b2d5afd52.png)
+
+This red box is the size of your Widget/Element.
+So in game anything your make such as a ```UIImage``` or ```UIText``` element in ```YOURWIDGETFILENAME``` will show up in this space.
