@@ -1,4 +1,4 @@
 I am a Sidebar!
 
-- [[Home]]
+> [[Home]]
   - [LUI](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI)
