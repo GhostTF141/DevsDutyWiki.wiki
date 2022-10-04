@@ -23,7 +23,7 @@ If you're planning on doing any editing to the HUD for your map/mod then please 
 # Applications To Consider
 ## LUI Editor
 
-LUI Editor is an application made by LilRifa.
+LUI Editor is an application made by ```LilRifa```.
 What this application does is it makes it easier to get placements for Elements on screen.
 
 LUI Editor is definitely the "better" application to use as it works with not just placing one element on screen but also works with adding widgets inside of other widgets.
