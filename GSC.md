@@ -1,3 +1,13 @@
 # Scripting Basics
 ## Change Starting Weapon
-    
+
+Want to use that shiny new gun as the starting weapon for your map/mod?
+if so follow along!
+
+Go to ```BlackOps3Root/usermaps/MAPNAME/scripts/zm``` and open the ```map name.gsc``` file.
+
+Find this line: ```zm_usermap::main();```
+
+Add the following underneath: ```startingWeapon = "anyweapon";
+weapon = getWeapon(startingWeapon);
+level.start_weapon = (weapon);```
