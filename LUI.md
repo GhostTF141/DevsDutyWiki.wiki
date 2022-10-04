@@ -23,10 +23,18 @@ If you're planning on doing any editing to the HUD for your map/mod then please 
 # Element Basics
 ## Creating An Image Element
 
+Down below I will show you how to create a Image Element in LUA.
+
 ```
 self.testImage = LUI.UIImage.new()
 self.testImage:setLeftRight(true, true, 0, 0)
 self.testImage:setTopBottom(true, true, 0, 0)
 self.testImage:setImage(RegisterImage("test_image"))
 self:addElement(self.testImage)
+```
+So to explain the above let's go line by line:
+
+First of all we have to make the element use the ```UIImage``` element in LUI by doing:
+```
+self.testImage = LUI.UIImage.new()
 ```
