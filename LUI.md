@@ -2,11 +2,8 @@
 [Requirements](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI/)
 </details>
 
-
-<details><summary>Does work</summary>
-
-[hi](https://hello.ca)
-
+<details>
+[Requirements](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI/)
 </details>
 
 Requirements: 
