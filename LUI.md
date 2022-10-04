@@ -107,4 +107,31 @@ This is where using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lu
 This red box is the size of your Widget/Element.
 So in game anything your make such as a ```UIImage``` or ```UIText``` element in ```YOURWIDGETFILENAME``` will show up in this space.
 
+From now on we will call this file our ```Container``` as its now our file that houses all the things we want to display.
+
 ## Positioning A Widget Within A Widget
+
+Positioning a widget within a widget is simple after some understanding.
+
+Above I showed you how to position a element. Lets say you have 2 LUA files lets call them ```file A``` & ```file B``` from now on.
+
+So ```file A``` is the file you done a ```require``` for in your Main HUD File, and ```file B``` is the file that has a ```UIImage``` element inside of it.
+
+So inside of ```file A``` we need to set the ```Widget``` size but a little different this time.
+```
+Widget:setLeftRight(true, false, 0, 300)
+Widget:setTopBottom(true, false, 0, 120)
+```
+So what we've done here is Anchor the ```Widget``` to the Left & Top of the ```Container``` like we discussed above.
+We have also set the Right & Bottom to ```false``` while having Left & Top as ```true```.
+
+We have given the Right & Bottom the opposite of what our ```Containers``` placements.
+This makes our ```Widget``` file as big as the ```Container```.
+
+You can use [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) to figure this out by just creating a new element while having your ```Container``` selected as such:
+![LUI-Editor 05_10_2022 00_46_24](https://user-images.githubusercontent.com/114828812/193950432-d827e36d-d6b0-4f18-a06f-4ffcf8fb3277.png)
+I now have 2 different elements in [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) that are both the same size.
+
+That will be my ```Container``` & ```Widget``` files sizing done!
+
+You can learn more by using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) yourself & testing things out to get comfortable with the way LUA handles Anchors and Placements.
