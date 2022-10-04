@@ -19,6 +19,8 @@ Replace ```YourWeapon``` with the weapon file name of your choice. (Example: ar_
 
 Save the file, link your map/mod & enjoy your shiny new weapon!
 
+
+
 ## Change Mulekick Weapon Limit
 
 Had enough of being limited to 3 weapons with Mulekick?
@@ -35,6 +37,8 @@ Add the following underneath:
 Change ```3``` to your desired weapon limit & you're finished.
 
 Save the file, link your map/mod & enjoy your Changes!
+
+
 
 ## Change Player Starting Points
 
