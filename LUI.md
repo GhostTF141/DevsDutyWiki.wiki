@@ -27,3 +27,6 @@ LUI Editor is an application made by LilRifa.
 What this application does is it makes it easier to get placements for Elements on screen.
 
 LUI Editor is definitely the "better" application to use as it works with not just placing one element on screen but also works with adding widgets inside of other widgets.
+You can download LUI Editor from [Here](https://mega.nz/file/zzRCibYR#R4IZQ1OMwKYFH7SkLf4jaCT1bSjintvuc_g826NjAMA)
+
+Thanks To ```LilRifa``` for the application!
