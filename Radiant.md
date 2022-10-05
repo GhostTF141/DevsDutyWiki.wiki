@@ -13,7 +13,9 @@ You can download the prefab for Widows Wine [Here](https://mega.nz/file/LvgWkB7A
 
 You may have noticed that when a dog round starts, no dogs spawn in the map and the rounds will not advance anymore.
 This is because the actor for the dogs is not in radiant.
-To find the actor, open you entity browser & navigate to ```Actor - Spawner_Zm_Factory - Zombie_dog``` and place it in your map.
+To find the actor, open you entity browser & navigate to 
+
+```Actor - Spawner_Zm_Factory - Zombie_dog``` and place it in your map.
 
 ![dog_actor](https://user-images.githubusercontent.com/76749569/193960949-cc360de8-f151-47c5-aec8-d00f81997865.png)
 ![dog_actor_rad](https://user-images.githubusercontent.com/76749569/193961235-84b5bf11-61ff-4035-a712-0a9de7a79901.png)
