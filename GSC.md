@@ -31,7 +31,7 @@ Add the following underneath:
 
 Change ```3``` to your desired weapon limit & you're finished.
 
-Save the file, link your map/mod & enjoy your Changes!
+Save the file, link your map/mod & enjoy your changes!
 
 ## Change Player Starting Points
 
@@ -48,7 +48,7 @@ Add the following underneath:
 
 Change ```500000``` to your desired points amount & you're finished.
 
-Save the file, link your map/mod & enjoy your Changes!
+Save the file, link your map/mod & enjoy your changes!
 
 ## Adding Spare Change
 
@@ -66,7 +66,7 @@ If not already there, the using for ```_zm_perks.gsc``` is ```required``` at the
 
 ```#using scripts\zm\_zm_perks;```
 
-Save the file, link your map/mod & enjoy your Changes!
+Save the file, link your map/mod & enjoy your changes!
 
 # Scripting Essentials
 ## Fixing Powerlag
