@@ -97,6 +97,8 @@ YOURWIDGET:setTopBottom(false, true, -120, 0)
 HudRef:addElement(YOURWIDGET)
 HudRef.YOURWIDGETFILENAME= YOURWIDGET
 ```
+Obviously changing ```YOURWIDGET``` to a short version of ```YOURWIDGETFILENAME``` & changing ```YOURWIDGETFILENAME``` to your LUA file name.
+
 So this is where many people get confused, so pay attention!
 Earlier we spoke about using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) to get the position of your widgets/elements on screen.
 
@@ -105,7 +107,7 @@ This is where using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lu
 ![LUI-Editor 05_10_2022 00_13_31](https://user-images.githubusercontent.com/114828812/193947389-6668a7b3-5e7d-4a1a-9e8b-970b2d5afd52.png)
 
 This red box is the size of your Widget/Element.
-So in game anything your make such as a ```UIImage``` or ```UIText``` element in ```YOURWIDGETFILENAME``` will show up in this space.
+So in game anything you make such as a ```UIImage``` or ```UIText``` element in ```YOURWIDGETFILENAME``` will show up in this space.
 
 From now on we will call this file our ```Container``` as its now our file that houses all the things we want to display.
 
