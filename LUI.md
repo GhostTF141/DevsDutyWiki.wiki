@@ -146,3 +146,34 @@ Lets say I want ```file B``` to display at a certain point in ```file A```, I wo
 Don't forget to ```require``` your ```file B``` like we showed [Here](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#requiring-in-lua)
 
 You can learn more by using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) yourself & testing things out to get comfortable with the way LUA handles Anchors and Placements.
+
+# Subscribing
+## Subscribing To Models
+
+Subscribing to models is very simple, you can easily subscribe to a model like shown below:
+
+```
+Widget:subscribeToModel(Engine.GetModel(Engine.GetModelForController(InstanceRef), "CurrentWeapon.ammoInClip"), function(ModelRef)
+    local ammo = Engine.GetModelValue(ModelRef)
+
+    if ammo ~= nil then
+        Widget.ammo:setText(Engine.Localize(ammo))
+    end
+end)
+```
+
+What this does is subscribe to the given model and display information that is stored in that model.
+So this one above for example will display the ammo I have in my weapons clip & update every time the Value changes.
+
+## Subscribing To Element Models
+
+Subscribing to element models is very simple just like above, you can easily subscribe to an element model like shown below:
+
+```
+Widget.icon:linkToElementModel(Widget, "CurrentWeapon.viewmodelWeaponName", true, function (ModelRef)
+   HudRef:updateElementState(Widget, {name = "model_validation", menu = HudRef, controller = InstanceRef, modelValue = Engine.GetModelValue(ModelRef), modelName = "CurrentWeapon.viewmodelWeaponName"})
+end)
+```
+
+What this does is subscribe to the given element model and display information that is stored in that model.
+So this one above for example will display the weapon icon & update every time the weapon changes.
