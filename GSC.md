@@ -62,7 +62,7 @@ Add the following underneath:
 
 ```level thread zm_perks::spare_change();```
 
-If not already there, the using for _zm_perks.gsc is ```requires``` at the top of your ```mapname.gsc``` or an Unresolved external error will happen.
+If not already there, the using for _zm_perks.gsc is ```required``` at the top of your ```mapname.gsc``` or an Unresolved external error will happen.
 
 ```#using scripts\zm\_zm_perks;```
 
