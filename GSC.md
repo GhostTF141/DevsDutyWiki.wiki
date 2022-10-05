@@ -162,4 +162,4 @@ To this: ```//scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc```
 
 Save the files, link your map/mod & enjoy the extra clip ammo!
 
-You can download the script [Here](https://mega.nz/file/K6JBgBSK#nFagRxBKt4Q40HtjlhehCzI7pf66_ZPgTUUUp-3xGlA)
+You can download the script [Here](https://mega.nz/file/K6JBgBSK#nFagRxBKt4Q40HtjlhehCzI7pf66_ZPgTUUUp-3xGlA).
