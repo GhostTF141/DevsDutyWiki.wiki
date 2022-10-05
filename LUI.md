@@ -125,7 +125,7 @@ Widget:setTopBottom(true, false, 0, 120)
 So what we've done here is Anchor the ```Widget``` to the Left & Top of the ```Container``` like we discussed above.
 We have also set the Right & Bottom to ```false``` while having Left & Top as ```true```.
 
-We have given the Right & Bottom the opposite of what our ```Containers``` placements.
+We have given the Right & Bottom the opposite of what our ```Containers``` placements are.
 This makes our ```Widget``` file as big as the ```Container```.
 
 You can use [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) to figure this out by just creating a new element while having your ```Container``` selected as such:
@@ -140,5 +140,7 @@ Then this is where  ```file B``` comes into play, you then use the program of yo
 Lets say I want ```file B``` to display at a certain point in ```file A```, I would then repeat what I did above to get the placements but make the Anchors set to Left & Top of ```true``` and Right & Bottom to ```false``` and make sure that my placements are exactly where I want my ```file B``` contents to show.
 
 ```file B``` will need its own ```Widget``` sizing like how ```file A``` did above. 
+
+Don't forget to ```require``` your ```file B``` like we showed [Here](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#requiring-in-lua)
 
 You can learn more by using [LUI Editor](https://github.com/i-Dypsy/bo3-wiki/wiki/LUI#lui-editor) yourself & testing things out to get comfortable with the way LUA handles Anchors and Placements.
