@@ -135,6 +135,8 @@ Powerlag is cause by turning on the power and all hintstrings loading for the pe
 
 This will be sure to fix that!
 
+Save the file, link your map/mod & enjoy your lag free gameplay!
+
 # Additional Features
 ## Black Ops 4 Max Ammo
 
@@ -144,6 +146,24 @@ In Black Ops III when you pick up a max ammo it only refills your weapons stock 
 
 However this all changed in Black Ops 4, Since Black Ops 4 Max Ammo has always refilled not just your stock but also your weapons clip ammo!
 
-Neat Feature Right!?
+To begin with head over to: ```BlackOps3Root/usermaps/MAPNAME/scripts/zm```
 
-Well we present you with Black Ops 4's Max Ammo that refills your clip and stock ammo! You can download the script [Here](https://mega.nz/file/K6JBgBSK#nFagRxBKt4Q40HtjlhehCzI7pf66_ZPgTUUUp-3xGlA)
+Put the ```_zm_powerup_full_ammo.gsc``` inside this folder.
+
+Then head to: ```BlackOps3Root/usermaps/MAPNAME/zone_source``` & open the ```mapname.zone``` file.
+
+Copy and paste this: ```scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc``` into your zone file.
+
+Now for the last part head over to: ```BlackOps3Root/zone_source/all/assetlist``` and open the ```zm_levelcommon.csv``` file.
+
+Go to line 7071 & change this: 
+
+```scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc``` 
+
+To this:
+
+```//scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc```
+
+Save the files, link your map/mod & enjoy the extra clip ammo!
+
+You can download the script [Here](https://mega.nz/file/K6JBgBSK#nFagRxBKt4Q40HtjlhehCzI7pf66_ZPgTUUUp-3xGlA)
