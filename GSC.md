@@ -134,3 +134,14 @@ function fix_powerlag()
 Powerlag is cause by turning on the power and all hintstrings loading for the perk machines and everything else at the exact same time which cause the "lag" you experience.
 
 This will be sure to fix that!
+
+# Additional Features
+## Black Ops 4 Max Ammo
+
+Want Max Ammo to be more useful?
+
+In Black Ops III when you pick up a max ammo it only refills your weapons stock ammo.
+However this all changed in Black Ops 4, Since Black Ops 4 Max Ammo has always refilled not just your stock but also your weapons clip ammo!
+Neat Feature Right!?
+
+Well we present you with Black Ops 4's Max Ammo that refills your clip and stock ammo! You can download the script [Here](https://mega.nz/file/K6JBgBSK#nFagRxBKt4Q40HtjlhehCzI7pf66_ZPgTUUUp-3xGlA)
