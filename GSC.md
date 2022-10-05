@@ -50,6 +50,28 @@ Change ```500000``` to your desired points amount & you're finished.
 
 Save the file, link your map/mod & enjoy your Changes!
 
+## Adding Spare Change
+
+Do you want some extra points when going prone in front of a perk machine?
+
+Go to ```BlackOps3Root/usermaps/MAPNAME/scripts/zm``` and open the ```mapname.gsc``` file.
+
+Find this line: ```zm_usermap::main();```
+
+Add the following underneath: 
+
+Find this line: ```zm_usermap::main();```
+
+Add the following underneath: 
+
+```level thread zm_perks::spare_change();```
+
+If not already there, the using for _zm_perks.gsc is ```requires``` at the top of your ```mapname.gsc``` or an Unresolved external error will happen.
+
+```#using scripts\zm\_zm_perks;```
+
+Save the file, link your map/mod & enjoy your Changes!
+
 # Scripting Essentials
 ## Fixing Powerlag
 
