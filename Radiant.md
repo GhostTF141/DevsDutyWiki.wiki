@@ -30,9 +30,20 @@ SCRIPT_NOTEWORTHY - zombie_dog_spawner
 # Quality Of Life
 ## Adding Widows Wine Machine
 
-In Black Ops III Mod Tools, Alot of things were not included. Such as a prefab for The Widows Wine Perk Machine.
+In Black Ops III Mod Tools, Alot of things were not included. Such as a prefab for the Widows Wine Perk Machine.
 This means that without this prefab you couldn't use Widows Wine in your maps.
 
 ![image](https://user-images.githubusercontent.com/114828812/193956866-48adee46-943c-4f14-a950-a79d4fac943c.png)
 
 You can download the prefab for Widows Wine [Here](https://mega.nz/file/LvgWkB7A#bB_6T621NTbFa_bd-F7gofW0G93YvE5odMkU_yAXPDA).
+
+## Adding Deadshot Machine
+
+In Black Ops III Mod Tools, Alot of things were not included. Such as a model for the Deadshot Perk Machine.
+This means that without this model you couldn't see the Deadshot Machine in Radiant.
+
+Well you don't have to worry about doing all the work to get this in radiant as we've very kindly done it for you!
+
+![image](https://user-images.githubusercontent.com/114828812/194184482-d7ce1fa8-038c-42c4-8637-56e5b3d4ce00.png)
+
+You can download the model for Deadshot [Here](https://mega.nz/file/i6hUDAjA#KIX47NtVWA_snHTEUTd_ycUw-3BEkkKR2ooxywo1eF8).
