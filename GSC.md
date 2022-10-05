@@ -66,7 +66,7 @@ If not already there, the using for ```_zm_perks.gsc``` is ```required``` at the
 
 ```#using scripts\zm\_zm_perks;```
 
-Save the file, link your map/mod & enjoy your changes!
+Save the file, link your map/mod & enjoy your spare change!
 
 # Scripting Essentials
 ## Fixing Powerlag
