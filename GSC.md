@@ -156,13 +156,9 @@ Copy and paste this: ```scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc``` 
 
 Now for the last part head over to: ```BlackOps3Root/zone_source/all/assetlist``` and open the ```zm_levelcommon.csv``` file.
 
-Go to line 7071 & change this: 
+Go to line 7071 & change this: ```scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc``` 
 
-```scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc``` 
-
-To this:
-
-```//scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc```
+To this: ```//scriptparsetree,scripts/zm/_zm_powerup_full_ammo.gsc```
 
 Save the files, link your map/mod & enjoy the extra clip ammo!
 
