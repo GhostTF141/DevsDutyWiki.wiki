@@ -7,3 +7,27 @@ This means that without this prefab you couldn't use Widows Wine in your maps.
 ![image](https://user-images.githubusercontent.com/114828812/193956866-48adee46-943c-4f14-a950-a79d4fac943c.png)
 
 You can download the prefab for Widows Wine [Here](https://mega.nz/file/LvgWkB7A#bB_6T621NTbFa_bd-F7gofW0G93YvE5odMkU_yAXPDA).
+
+## Fixing Dog Rounds
+
+You may have notice that when a dog round starts, no dogs spawns in the map and the rounds will not advance anymore.
+This is because the actor for the dogs is not in radiant.
+To find the actor, open you entity browser navigate to ```Actor - Spawner_Zm_Factory - Zombie_dog``` and place in your map.
+
+![dog_actor](https://user-images.githubusercontent.com/76749569/193960949-cc360de8-f151-47c5-aec8-d00f81997865.png)
+![dog_actor_rad](https://user-images.githubusercontent.com/76749569/193961235-84b5bf11-61ff-4035-a712-0a9de7a79901.png)
+
+The following default KVP's on the actor will need to be edited to these values.
+```
+PROPERTY       VALUE
+ALERTONSPAWN - FALSE
+MAKEROOM     - TRUE
+TARGETNAME   - special_dog_spawner
+```
+
+These KVP's below are user defined so are not on the list by default and need to be added by clicking the ```Add KVP``` button on the bottom right
+```
+PROPERTY            VALUE
+SCRIPT_FORCESPAWN - 1
+SCRIPT_NOTEWORTHY - zombie_dog_spawner
+```
