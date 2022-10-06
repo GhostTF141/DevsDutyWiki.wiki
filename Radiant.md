@@ -46,4 +46,4 @@ Well you don't have to worry about doing all the work to get this in radiant as 
 
 ![image](https://user-images.githubusercontent.com/114828812/194184482-d7ce1fa8-038c-42c4-8637-56e5b3d4ce00.png)
 
-You can download the model for Deadshot Daiquiri [Here](https://mega.nz/file/i6hUDAjA#KIX47NtVWA_snHTEUTd_ycUw-3BEkkKR2ooxywo1eF8).
+You can download the model for Deadshot Daiquiri [Here](https://mega.nz/file/2yITmaqZ#qCM2F1S0WNs6Keg4mz1DHp0bwAxvqMIUiv7RDUcB7ZU).
