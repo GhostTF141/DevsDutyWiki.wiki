@@ -37,13 +37,13 @@ This means that without this prefab you couldn't use Widows Wine in your maps.
 
 You can download the prefab for Widows Wine [Here](https://mega.nz/file/LvgWkB7A#bB_6T621NTbFa_bd-F7gofW0G93YvE5odMkU_yAXPDA).
 
-## Adding Deadshot Machine
+## Adding Deadshot Daiquiri Machine
 
-In Black Ops III Mod Tools, Alot of things were not included. Such as a model for the Deadshot Perk Machine.
-This means that without this model you couldn't see the Deadshot Machine in Radiant.
+In Black Ops III Mod Tools, Alot of things were not included. Such as a model for the Deadshot Daiquiri Perk Machine.
+This means that without this model you couldn't see the Deadshot Daiquiri Machine in Radiant.
 
 Well you don't have to worry about doing all the work to get this in radiant as we've very kindly done it for you!
 
 ![image](https://user-images.githubusercontent.com/114828812/194184482-d7ce1fa8-038c-42c4-8637-56e5b3d4ce00.png)
 
-You can download the model for Deadshot [Here](https://mega.nz/file/i6hUDAjA#KIX47NtVWA_snHTEUTd_ycUw-3BEkkKR2ooxywo1eF8).
+You can download the model for Deadshot Daiquiri [Here](https://mega.nz/file/i6hUDAjA#KIX47NtVWA_snHTEUTd_ycUw-3BEkkKR2ooxywo1eF8).
