@@ -177,3 +177,26 @@ end)
 
 What this does is subscribe to the given element model and display information that is stored in that model.
 So this one above for example will display the weapon icon & update every time the weapon changes.
+
+# Models
+
+## All `CurrentWeapon.` Models
+
+`currentWeapon.usingOffhand
+currentWeapon.weaponOverEnemy
+currentWeapon.currentShotCharge
+currentWeapon.clipMaxAmmo
+currentWeapon.ammoStock
+currentWeapon.weapon
+currentWeapon.equippedWeaponReference
+currentWeapon.viewmodelWeaponName
+currentWeapon.weaponReticle
+currentWeapon.lockOnWidget
+currentWeapon.lockedOnEnemy
+currentWeapon.lockedOnEnemyTeamHacking
+currentWeapon.lockedOnEnemyTeamTargetting
+currentWeapon.lockedOnEnemyTimeRemaining
+currentWeapon.aatIcon
+currentWeapon.ammoInClip
+currentWeapon.ammoInDWClip
+currentWeapon.weaponName`
