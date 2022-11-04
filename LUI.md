@@ -182,38 +182,38 @@ So this one above for example will display the weapon icon & update every time t
 
 ## All `CurrentWeapon.` Models
 
-`currentWeapon.usingOffhand
+`currentWeapon.usingOffhand`
 
-currentWeapon.weaponOverEnemy
+`currentWeapon.weaponOverEnemy`
 
-currentWeapon.currentShotCharge
+`currentWeapon.currentShotCharge`
 
-currentWeapon.clipMaxAmmo
+`currentWeapon.clipMaxAmmo`
 
-currentWeapon.ammoStock
+`currentWeapon.ammoStock`
 
-currentWeapon.weapon
+`currentWeapon.weapon`
 
-currentWeapon.equippedWeaponReference
+`currentWeapon.equippedWeaponReference`
 
-currentWeapon.viewmodelWeaponName
+`currentWeapon.viewmodelWeaponName`
 
-currentWeapon.weaponReticle
+`currentWeapon.weaponReticle`
 
-currentWeapon.lockOnWidget
+`currentWeapon.lockOnWidget`
 
-currentWeapon.lockedOnEnemy
+`currentWeapon.lockedOnEnemy`
 
-currentWeapon.lockedOnEnemyTeamHacking
+`currentWeapon.lockedOnEnemyTeamHacking`
 
-currentWeapon.lockedOnEnemyTeamTargetting
+`currentWeapon.lockedOnEnemyTeamTargetting`
 
-currentWeapon.lockedOnEnemyTimeRemaining
+`currentWeapon.lockedOnEnemyTimeRemaining`
 
-currentWeapon.aatIcon
+`currentWeapon.aatIcon`
 
-currentWeapon.ammoInClip
+`currentWeapon.ammoInClip`
 
-currentWeapon.ammoInDWClip
+`currentWeapon.ammoInDWClip`
 
-currentWeapon.weaponName`
+`currentWeapon.weaponName`
