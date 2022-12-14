@@ -217,3 +217,45 @@ So this one above for example will display the weapon icon & update every time t
 `currentWeapon.ammoInDWClip`
 
 `currentWeapon.weaponName`
+
+# Stock Black Ops III LUA Files
+
+## Obtaining Stock LUA Files
+
+Stock LUA files can be very helpful in learning Black Ops III's LUA functions & coding.
+Obtaining stock LUA files from Black Ops III is no hard process and many of you have probably already come across them.
+
+To obtain any LUA file from Black Ops III follow the steps below:
+
+**1**) Load Black Ops III and depending on what you want to export you'll need to load the specific map that uses the LUA you want to export.
+
+**2**) Load Greyhound which can be downloaded from [Here.](https://github.com/Scobalula/Greyhound)
+
+**3**) Once Greyhound is loaded click "Settings".
+
+![settings](https://user-images.githubusercontent.com/114828812/207642054-e18c9661-1fc0-4472-9baf-c8711b6a86a0.png)
+
+**4**) Make sure that "Load 'Raw Files' from the game" is checked like below:
+
+![image](https://user-images.githubusercontent.com/114828812/207642421-cfa6dac4-6e02-41fd-a4f9-f279b89e39fa.png)
+
+**5**) Click "Load Game" in Greyhound and then you should see "Rawfile" assets are now loaded.
+
+**6**) Now export the files you want and they will be in the Greyhound "exported_files\black_ops_3\xrawfiles\ui" folder.
+
+## Decompiling Stock Files
+
+Below I have written a step by step guide for decompiling stock Black Ops III LUA files but I have also provided a download for **ALL**
+decompiled stock LUA files available in Black Ops III.
+
+You can download my decompiled stock Black Ops III LUA files [Here.](https://mega.nz/file/evpy1RQL#iPYQoF_Us9SN8kLI2_o85Lh7dlAfm6xaQTGJjIi9Uqk)
+
+**1**) Firstly download JarikCoding's LUA Decompiler [Here.](https://mega.nz/file/zz4zBBLa#j1eBuMwely8nguSPxkwtv5w9UYcQTmC_Fxwu5SWcUWU)
+
+**2**) Extract the decompiler and place the folder whereever you would like.
+
+**3**) Find your exported **.LUAC/.LUA** file that you exported using Greyhound.
+
+**4**) Lastly drag your exported file onto the CoDLuaDecompiler.exe and let the application do its thing. Press Enter once it tells you to and now you have decompiled your LUA file into a editable/readable **.Dec** file.
+
+**5**) Congrats, now you can use your decompiled file in Black Ops III and make edits as you wish.
