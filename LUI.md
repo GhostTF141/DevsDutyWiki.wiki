@@ -243,6 +243,8 @@ To obtain any LUA file from Black Ops III follow the steps below:
 
 **6**) Now export the files you want and they will be in the Greyhound "exported_files\black_ops_3\xrawfiles\ui" folder.
 
+**Thanks to Scobalula for his Applications!**
+
 ## Decompiling Stock Files
 
 Below I have written a step by step guide for decompiling stock Black Ops III LUA files but I have also provided a download for **ALL**
