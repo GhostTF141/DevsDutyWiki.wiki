@@ -1,6 +1,6 @@
 Welcome to The DevsDuty Wiki!
 
-![image](https://user-images.githubusercontent.com/114828812/207626689-1860c013-2005-4828-9b2d-befa54aaa53a.png)
+![Image](https://user-images.githubusercontent.com/114828812/207626689-1860c013-2005-4828-9b2d-befa54aaa53a.png)
 
 
 Here you will find Tutorials, Guides, Information & Releases.
