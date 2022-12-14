@@ -9,4 +9,4 @@ Dont forget to also credit *Dypsy* & *gtlad* if you use this wiki at all.
 Alot of time and effort goes into maintaining this wiki for you guys.
 
 *_Please contact us on discord: Dypsy#9755 & gtlad#5822_*
-*_Or join the server on Discord: "DevsDuty":https://discord.gg/curHJp2GED_*
+_**Or join the server on Discord: "DevsDuty":https://discord.gg/curHJp2GED**_
