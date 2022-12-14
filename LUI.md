@@ -259,3 +259,5 @@ You can download my decompiled stock Black Ops III LUA files [Here.](https://meg
 **4**) Lastly drag your exported file onto the CoDLuaDecompiler.exe and let the application do its thing. Press Enter once it tells you to and now you have decompiled your LUA file into a editable/readable **.Dec** file.
 
 **5**) Congrats, now you can use your decompiled file in Black Ops III and make edits as you wish.
+
+**Thanks to JarikCoding for his LUA Decompiler!**
