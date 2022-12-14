@@ -13,4 +13,4 @@ Alot of time and effort goes into maintaining this wiki for you guys.
 **_Please contact us on discord: Dypsy#9755 & gtlad#5822_**
 _**Or join the server on Discord: "DevsDuty":https://discord.gg/curHJp2GED**_
 
-Credit To *Ghost*, *gtlad* & *NoLxve* for assistance and setting up the Wiki!
+Credit To **Ghost**, **gtlad** & **NoLxve** for assistance and setting up the Wiki!
