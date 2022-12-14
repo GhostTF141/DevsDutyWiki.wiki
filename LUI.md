@@ -29,6 +29,7 @@ What this application does is it makes it easier to get placements for Elements 
 LUI Editor is definitely the "better" application to use as it works with not just placing one element on screen but also works with adding widgets inside of other widgets.
 
 ![image](https://user-images.githubusercontent.com/114828812/193947036-fa4e3ac1-f222-490d-af13-95ad04f895e6.png)
+![image](https://user-images.githubusercontent.com/114828812/207626416-62f99413-504e-491c-8428-1b441b1f10ab.png)
 
 You can download LUI Editor from [Here](https://mega.nz/file/zzRCibYR#R4IZQ1OMwKYFH7SkLf4jaCT1bSjintvuc_g826NjAMA).
 
