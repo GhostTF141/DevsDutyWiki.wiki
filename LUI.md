@@ -270,6 +270,10 @@ You can download my decompiled stock Black Ops III LUA files [Here.](https://meg
 
 Since L3akmod released people such as **LilRifa**, **MikeyRay** & **JarikCoding** have released Utility files that make scripting in LUA not only cleaner but more efficient! These Utils can help to shorten file length and other things.
 
+When using Utils you have to require them in the file you want to use them in, so for example:
+
+`require("ui.utils.T7FontLoader")`
+
 ## Utils & What They Do
 
 ### LilRifa's Subscription Utils
