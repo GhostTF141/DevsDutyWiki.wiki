@@ -263,3 +263,50 @@ You can download my decompiled stock Black Ops III LUA files [Here.](https://meg
 **5**) Congrats, now you can use your decompiled file in Black Ops III and make edits as you wish.
 
 **Thanks to JarikCoding for his LUA Decompiler!**
+
+# Custom Utilities
+
+## What Are Utils?
+
+Since L3akmod released people such as **LilRifa**, **MikeyRay** & **JarikCoding** have released Utility files that make scripting in LUA not only cleaner but more efficient! These Utils can help to shorten file length and other things.
+
+## Utils & What They Do
+
+### LilRifa's Subscription Utils
+
+**LilRifa** publicly released a Subscription Util File that houses the following functions:
+
+`SubscribeToVisibilityBitAndUpdateElementState`
+
+`SubscribeToModelAndUpdateState`
+
+`LinkToElementModelAndUpdateState`
+
+`SubscribeToModelByName`
+
+These are pretty self explanatory but essentially what they do is Subscribe to different models such as **Element Models** & **Standard Models** for example & update the current state of the Models.
+
+Example Of 2 functions being used:
+
+`LilrifaUtils.SubscribeToModelAndUpdateState(InstanceRef, HudRef, HudRef.Score, "hudItems.playerSpawned")`
+
+`LilrifaUtils.SubscribeToVisibilityBitAndUpdateElementState(InstanceRef, HudRef, HudRef.Score, Enum.UIVisibilityBit.BIT_HUD_VISIBLE)`
+
+You can download LilRifa's Subscription Utils [Here.](https://mega.nz/file/j6YjyBDK#iCx8RKtMmZNK8XRm6jF676pWZGA5sLh2Lc7xSW3Ow7o)
+
+### MikeyRay's FontLoader Util
+
+**MikeyRay** publicly released a FontLoader Util File that loads any custom font that you use inside your LUA to stop any jittering or slowness caused from loading fonts only when they are first seen.
+
+This is something I use personally and would advise anyone to use when doing LUA with custom fonts.
+
+Example Of the FontLoader being used:
+
+`FontLoader(self, {"mwii/primary_light", "mwii/primary_regular", "mwii/primary_bold"})`
+ 
+This gets the font from the specified path and loads them through the function of FontLoader. 
+FontLoader creates a Text Element off screen and sets text using each font listed to make sure that each font is loaded before even being seen.
+
+This totally avoids issues including jittering and or slowness like stated earlier.
+
+You can download MikeyRay's FontLoader Util [Here.](https://mega.nz/file/qiJHXKIS#Sr5Pno7ofbRLVAlpnToC5KvttGVJ2CLqi9NhmdoacTY)
